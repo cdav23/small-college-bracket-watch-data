@@ -1,0 +1,431 @@
+{
+ "_note": "Corrections from official league schedules. fix: feed game id -> swap home/away and/or new date (only while scheduled). drop: scheduled feed games not on the league schedule. add: league games the feed lacks (dropped once the feed lists that date + matchup).",
+ "d2-men": {
+  "fix": {
+   "6665352": {
+    "swap": true,
+    "_why": "Jan 7: LSC calendar has Eastern N.M. at St. Edward's"
+   },
+   "6665360": {
+    "swap": true,
+    "_why": "Feb 18: LSC calendar has Sul Ross St. at St. Edward's"
+   },
+   "6662237": {
+    "date": "2027-02-13",
+    "_why": "LSC calendar: Lubbock Christian at Texas A&M-Kingsville is Feb 13, not Feb 18"
+   },
+   "6676401": {
+    "date": "2027-01-02",
+    "_why": "NE10 calendar: Pace at Franklin Pierce is Jan 2"
+   },
+   "6676582": {
+    "swap": true,
+    "_why": "Jan 23: RMAC calendar has Chadron St. at N.M. Highlands"
+   },
+   "6678699": {
+    "swap": true,
+    "_why": "Dec 19: PSAC calendar has California at East Stroudsburg"
+   },
+   "6675518": {
+    "date": "2027-01-14",
+    "_why": "PSAC calendar: Seton Hill at Lock Haven is Jan 14"
+   },
+   "6672893": {
+    "swap": true,
+    "_why": "Feb 24: PSAC calendar has IUP at Gannon"
+   },
+   "6679797": {
+    "hs": 56,
+    "as": 94,
+    "_why": "Dec 16 Embry-Riddle 94, P.R.-Bayamon 56 (erauathletics.com schedule); NCAA scoreboard never marked it final"
+   }
+  },
+  "add": [
+   {
+    "id": "add-lsc-m-0123-lcu-uttyler",
+    "date": "2027-01-23",
+    "h": "lubbock-christian",
+    "hn": "Lubbock Christian",
+    "hc": "lone-star",
+    "a": "texas-tyler",
+    "an": "UT Tyler",
+    "ac": "lone-star",
+    "_why": "LSC calendar; missing from feed"
+   },
+   {
+    "id": "add-pbc-m-0127-usc-beaufort-gru-augusta",
+    "date": "2027-01-27",
+    "h": "usc-beaufort",
+    "hn": "USC Beaufort",
+    "hc": "peach-belt",
+    "a": "gru-augusta",
+    "an": "Augusta",
+    "ac": "peach-belt",
+    "_why": "PBC calendar; missing from feed"
+   }
+  ]
+ },
+ "d2-women": {
+  "fix": {
+   "6660159": {
+    "h": "tex-am-kingsville",
+    "hn": "Texas A&M-Kingsville",
+    "_why": "Jan 28: LSC calendar has Sul Ross St. at Texas A&M-Kingsville (feed says A&M International)"
+   },
+   "6656976": {
+    "swap": true,
+    "_why": "Feb 13: LSC calendar has Texas Woman's at Oklahoma Christian"
+   },
+   "6657299": {
+    "swap": true,
+    "_why": "Feb 27: LSC calendar has St. Mary's at St. Edward's"
+   },
+   "6658950": {
+    "date": "2027-01-02",
+    "_why": "NE10 calendar: Pace at Franklin Pierce is Jan 2"
+   },
+   "6659942": {
+    "swap": true,
+    "_why": "Jan 12: NE10 calendar has Bentley at American Int'l"
+   },
+   "6660327": {
+    "swap": true,
+    "_why": "Feb 6: NE10 calendar has Assumption at American Int'l"
+   },
+   "6659553": {
+    "swap": true,
+    "_why": "Feb 20: NE10 calendar has Franklin Pierce at Assumption"
+   }
+  },
+  "drop": {
+   "6657174": "Dec 31 UT Permian Basin at UT Tyler: not on the LSC calendar"
+  },
+  "add": [
+   {
+    "id": "add-lsc-w-0123-lubbock-christian-texas-tyler",
+    "date": "2027-01-23",
+    "h": "lubbock-christian",
+    "hn": "Lubbock Christian",
+    "hc": "lone-star",
+    "a": "texas-tyler",
+    "an": "UT Tyler",
+    "ac": "lone-star",
+    "_why": "LSC calendar; missing from feed"
+   },
+   {
+    "id": "add-lsc-w-0123-midwestern-st-texas-womans",
+    "date": "2027-01-23",
+    "h": "midwestern-st",
+    "hn": "Midwestern St.",
+    "hc": "lone-star",
+    "a": "texas-womans",
+    "an": "Texas Woman's",
+    "ac": "lone-star",
+    "_why": "LSC calendar; missing from feed"
+   },
+   {
+    "id": "add-lsc-w-0123-st-edwards-cameron",
+    "date": "2027-01-23",
+    "h": "st-edwards",
+    "hn": "St. Edward's",
+    "hc": "lone-star",
+    "a": "cameron",
+    "an": "Cameron",
+    "ac": "lone-star",
+    "_why": "LSC calendar; missing from feed"
+   },
+   {
+    "id": "add-lsc-w-0123-st-marys-tx-okla-christian",
+    "date": "2027-01-23",
+    "h": "st-marys-tx",
+    "hn": "St. Mary's (TX)",
+    "hc": "lone-star",
+    "a": "okla-christian",
+    "an": "Oklahoma Christian",
+    "ac": "lone-star",
+    "_why": "LSC calendar; missing from feed"
+   },
+   {
+    "id": "add-lsc-w-0123-tex-permian-basin-tex-am-intl",
+    "date": "2027-01-23",
+    "h": "tex-permian-basin",
+    "hn": "UT Permian Basin",
+    "hc": "lone-star",
+    "a": "tex-am-intl",
+    "an": "Texas A&M International",
+    "ac": "lone-star",
+    "_why": "LSC calendar; missing from feed"
+   },
+   {
+    "id": "add-lsc-w-0123-texas-dallas-western-nm",
+    "date": "2027-01-23",
+    "h": "texas-dallas",
+    "hn": "UT Dallas",
+    "hc": "lone-star",
+    "a": "western-nm",
+    "an": "Western N.M.",
+    "ac": "lone-star",
+    "_why": "LSC calendar; missing from feed"
+   },
+   {
+    "id": "add-lsc-w-0123-west-tex-am-eastern-nm",
+    "date": "2027-01-23",
+    "h": "west-tex-am",
+    "hn": "West Texas A&M",
+    "hc": "lone-star",
+    "a": "eastern-nm",
+    "an": "Eastern N.M.",
+    "ac": "lone-star",
+    "_why": "LSC calendar; missing from feed"
+   },
+   {
+    "id": "add-lsc-w-0213-tex-am-kingsville-lubbock-christian",
+    "date": "2027-02-13",
+    "h": "tex-am-kingsville",
+    "hn": "Texas A&M-Kingsville",
+    "hc": "lone-star",
+    "a": "lubbock-christian",
+    "an": "Lubbock Christian",
+    "ac": "lone-star",
+    "_why": "LSC calendar; missing from feed"
+   },
+   {
+    "id": "add-ne10-w-0123-american-intl-st-anselm",
+    "date": "2027-01-23",
+    "h": "american-intl",
+    "hn": "American Int'l",
+    "hc": "ne10",
+    "a": "st-anselm",
+    "an": "Saint Anselm",
+    "ac": "ne10",
+    "_why": "NE10 calendar; missing from feed"
+   },
+   {
+    "id": "add-ne10-w-0123-franklin-pierce-assumption",
+    "date": "2027-01-23",
+    "h": "franklin-pierce",
+    "hn": "Franklin Pierce",
+    "hc": "ne10",
+    "a": "assumption",
+    "an": "Assumption",
+    "ac": "ne10",
+    "_why": "NE10 calendar; missing from feed"
+   },
+   {
+    "id": "add-ne10-w-0123-adelphi-bentley",
+    "date": "2027-01-23",
+    "h": "adelphi",
+    "hn": "Adelphi",
+    "hc": "ne10",
+    "a": "bentley",
+    "an": "Bentley",
+    "ac": "ne10",
+    "_why": "NE10 calendar; missing from feed"
+   },
+   {
+    "id": "add-ne10-w-0123-pace-southern-nh",
+    "date": "2027-01-23",
+    "h": "pace",
+    "hn": "Pace",
+    "hc": "ne10",
+    "a": "southern-nh",
+    "an": "Southern N.H.",
+    "ac": "ne10",
+    "_why": "NE10 calendar; missing from feed"
+   },
+   {
+    "id": "add-ne10-w-0123-southern-conn-st-saint-michaels",
+    "date": "2027-01-23",
+    "h": "southern-conn-st",
+    "hn": "Southern Conn. St.",
+    "hc": "ne10",
+    "a": "saint-michaels",
+    "an": "Saint Michael's",
+    "ac": "ne10",
+    "_why": "NE10 calendar; missing from feed"
+   },
+   {
+    "id": "add-ne10-w-0109-assumption-american-intl",
+    "date": "2027-01-09",
+    "h": "assumption",
+    "hn": "Assumption",
+    "hc": "ne10",
+    "a": "american-intl",
+    "an": "American Int'l",
+    "ac": "ne10",
+    "_why": "NE10 calendar; missing from feed"
+   },
+   {
+    "id": "add-ne10-w-0112-southern-conn-st-assumption",
+    "date": "2027-01-12",
+    "h": "southern-conn-st",
+    "hn": "Southern Conn. St.",
+    "hc": "ne10",
+    "a": "assumption",
+    "an": "Assumption",
+    "ac": "ne10",
+    "_why": "NE10 calendar; missing from feed"
+   },
+   {
+    "id": "add-ne10-w-0209-assumption-southern-conn-st",
+    "date": "2027-02-09",
+    "h": "assumption",
+    "hn": "Assumption",
+    "hc": "ne10",
+    "a": "southern-conn-st",
+    "an": "Southern Conn. St.",
+    "ac": "ne10",
+    "_why": "NE10 calendar; missing from feed"
+   },
+   {
+    "id": "add-pw-w-0123-vanguard-biola",
+    "date": "2027-01-23",
+    "h": "vanguard",
+    "hn": "Vanguard",
+    "hc": "pacwest",
+    "a": "biola",
+    "an": "Biola",
+    "ac": "pacwest",
+    "_why": "PacWest calendar; missing from feed"
+   },
+   {
+    "id": "add-pw-w-0123-westmont-college-dominican-ca",
+    "date": "2027-01-23",
+    "h": "westmont-college",
+    "hn": "Westmont",
+    "hc": "pacwest",
+    "a": "dominican-ca",
+    "an": "Dominican (CA)",
+    "ac": "pacwest",
+    "_why": "PacWest calendar; missing from feed"
+   },
+   {
+    "id": "add-siac-w-0102-allen-fort-valley-st",
+    "date": "2027-01-02",
+    "h": "allen",
+    "hn": "Allen",
+    "hc": "siac",
+    "a": "fort-valley-st",
+    "an": "Fort Valley St.",
+    "ac": "siac",
+    "_why": "SIAC calendar; missing from feed"
+   },
+   {
+    "id": "add-pbc-w-0106-flagler-usc-beaufort",
+    "date": "2027-01-06",
+    "h": "flagler",
+    "hn": "Flagler",
+    "hc": "peach-belt",
+    "a": "usc-beaufort",
+    "an": "USC Beaufort",
+    "ac": "peach-belt",
+    "_why": "PBC calendar; missing from feed"
+   },
+   {
+    "id": "add-pbc-w-0217-usc-beaufort-flagler",
+    "date": "2027-02-17",
+    "h": "usc-beaufort",
+    "hn": "USC Beaufort",
+    "hc": "peach-belt",
+    "a": "flagler",
+    "an": "Flagler",
+    "ac": "peach-belt",
+    "_why": "PBC calendar; missing from feed"
+   },
+   {
+    "id": "add-psac-w-1220-shepherd-pitt-johnstown",
+    "date": "2026-12-20",
+    "h": "shepherd",
+    "hn": "Shepherd",
+    "hc": "psac",
+    "a": "pitt-johnstown",
+    "an": "Pitt-Johnstown",
+    "ac": "psac",
+    "_why": "PSAC calendar; missing from feed"
+   }
+  ]
+ },
+ "d3-men": {
+  "fix": {},
+  "drop": {},
+  "add": [
+   {
+    "id": "add-gnac-m-0213-lasell-elms",
+    "date": "2027-02-13",
+    "h": "lasell",
+    "hn": "Lasell",
+    "hc": "great-northeast",
+    "a": "elms",
+    "an": "Elms",
+    "ac": "great-northeast",
+    "_why": "GNAC schedule page; missing from feed"
+   }
+  ]
+ },
+ "d3-women": {
+  "fix": {
+   "6673735": {
+    "date": "2027-01-30",
+    "_why": "GNAC schedule: Mitchell at Regis is Jan 30 (feed says Jan 20)"
+   }
+  },
+  "drop": {},
+  "add": [
+   {
+    "id": "add-gnac-w-0105-norwich-albertus-magnus",
+    "date": "2027-01-05",
+    "h": "norwich",
+    "hn": "Norwich",
+    "hc": "great-northeast",
+    "a": "albertus-magnus",
+    "an": "Albertus Magnus",
+    "ac": "great-northeast",
+    "_why": "GNAC schedule page; missing from feed"
+   },
+   {
+    "id": "add-gnac-w-0107-albertus-magnus-colby-sawyer",
+    "date": "2027-01-07",
+    "h": "albertus-magnus",
+    "hn": "Albertus Magnus",
+    "hc": "great-northeast",
+    "a": "colby-sawyer",
+    "an": "Colby-Sawyer",
+    "ac": "great-northeast",
+    "_why": "GNAC schedule page; missing from feed"
+   },
+   {
+    "id": "add-gnac-w-0113-colby-sawyer-norwich",
+    "date": "2027-01-13",
+    "h": "colby-sawyer",
+    "hn": "Colby-Sawyer",
+    "hc": "great-northeast",
+    "a": "norwich",
+    "an": "Norwich",
+    "ac": "great-northeast",
+    "_why": "GNAC schedule page; missing from feed"
+   },
+   {
+    "id": "add-gnac-w-0130-albertus-magnus-norwich",
+    "date": "2027-01-30",
+    "h": "albertus-magnus",
+    "hn": "Albertus Magnus",
+    "hc": "great-northeast",
+    "a": "norwich",
+    "an": "Norwich",
+    "ac": "great-northeast",
+    "_why": "GNAC schedule page; missing from feed"
+   },
+   {
+    "id": "add-gnac-w-0213-colby-sawyer-albertus-magnus",
+    "date": "2027-02-13",
+    "h": "colby-sawyer",
+    "hn": "Colby-Sawyer",
+    "hc": "great-northeast",
+    "a": "albertus-magnus",
+    "an": "Albertus Magnus",
+    "ac": "great-northeast",
+    "_why": "GNAC schedule page; missing from feed"
+   }
+  ]
+ }
+}

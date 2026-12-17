@@ -1,0 +1,1087 @@
+{
+ "d2": {
+  "ciaa": {
+   "teams": 12,
+   "host": "neutral",
+   "source": "2027 CIAA tournament page (id=346): men + women at CFG Bank Arena, Baltimore, Feb 23-27. 12 teams, 6 per division, top 2 per division get byes, first round North vs South crossover; pairings fit the 2026 bracket; theciaa.com/sports/2024/5/23/Championship Dates.aspx; theciaa.com/news/2026/2/22 bracket release (seeding rule)",
+   "confirmed": "CIAA 2026-27 championship schedule (Feb 23-27, 2027, CFG Bank Arena, Baltimore) + 2026 bracket release: seeded by division record; ties h2h, conf win pct, h2h point diff (rating stand-in); no 2027 tiebreak document yet",
+   "divisions": {
+    "north": [
+     "bluefield-st",
+     "bowie-st",
+     "elizabeth-city-st",
+     "lincoln-pa",
+     "virginia-st",
+     "virginia-union"
+    ],
+    "south": [
+     "claflin",
+     "fayetteville-st",
+     "johnson-c-smith",
+     "livingstone",
+     "shaw",
+     "winston-salem"
+    ]
+   },
+   "bracket": [
+    [
+     "N3",
+     "S6"
+    ],
+    [
+     "N4",
+     "S5"
+    ],
+    [
+     "S3",
+     "N6"
+    ],
+    [
+     "S4",
+     "N5"
+    ],
+    [
+     "N1",
+     "G4"
+    ],
+    [
+     "N2",
+     "G3"
+    ],
+    [
+     "S1",
+     "G2"
+    ],
+    [
+     "S2",
+     "G1"
+    ],
+    [
+     "G5",
+     "G8"
+    ],
+    [
+     "G7",
+     "G6"
+    ],
+    [
+     "G9",
+     "G10"
+    ]
+   ],
+   "seed": "division",
+   "steps": [
+    "h2h",
+    "conf_pct"
+   ]
+  },
+  "mec": {
+   "teams": 10,
+   "host": "neutral",
+   "source": "MEC Basketball Policies & Procedures (2026-12-02) 4.1: 10-team tournament, top 6 get byes, 7th-10th play opening round; all rounds at a venue determined by the MEC (Wed opening round, QF Thu/Fri, semis + final Sat/Sun); 2026 results (mountaineast.org tournaments id=190): all games at WesBanco Arena, Wheeling; 7v10 + 8v9, then 1 v 8/9, 2 v 7/10, 3v6, 4v5",
+   "tiebreak": [
+    "head-to-head",
+    "record vs 1st place, then 2nd, 3rd, etc.",
+    "coin flip"
+   ],
+   "steps": [
+    "h2h",
+    "each_down"
+   ],
+   "confirmed": "Reviewed 12/16: policies (12/2/26) + 2026 bracket match the model (10 teams, one site); 2027 venue not posted (WesBanco Arena in 2026) If the tournament winner is ineligible for the NCAA automatic bid (Shawnee State, provisional), the runner-up takes it (assumed).",
+   "aq_ineligible": "runner-up"
+  },
+  "psac": {
+   "teams": 12,
+   "host": "higher",
+   "site_from": 9,
+   "divisions": {
+    "east": [
+     "bloomsburg",
+     "east-stroudsburg",
+     "kutztown",
+     "lock-haven",
+     "mansfield",
+     "millersville",
+     "shepherd",
+     "shippensburg",
+     "west-chester"
+    ],
+    "west": [
+     "california-pa",
+     "clarion",
+     "edinboro",
+     "gannon",
+     "indiana-pa",
+     "pitt-johnstown",
+     "seton-hill",
+     "slippery-rock"
+    ]
+   },
+   "bracket": [
+    [
+     "E3",
+     "E6"
+    ],
+    [
+     "E4",
+     "E5"
+    ],
+    [
+     "W3",
+     "W6"
+    ],
+    [
+     "W4",
+     "W5"
+    ],
+    [
+     "E1",
+     "G4"
+    ],
+    [
+     "E2",
+     "G3"
+    ],
+    [
+     "W1",
+     "G2"
+    ],
+    [
+     "W2",
+     "G1"
+    ],
+    [
+     "G7",
+     "G6"
+    ],
+    [
+     "G8",
+     "G5"
+    ],
+    [
+     "G9",
+     "G10"
+    ]
+   ],
+   "source": "PSAC Basketball handbook (Basketball_Men.pdf): top 6 per division; #6 at #3, #5 at #4 within division; semis + final at the highest remaining seed of the host division (West in odd years, else top remaining seed of the other division). Quarterfinal pairings follow the 2026 bracket (crossover: E1 v W4/5, E2 v W3/6, W1 v E4/5, W2 v E3/6) because the handbook's within-division quarterfinals no longer match. 2026 MBB (id=187) + WBB (id=194) brackets.",
+   "tiebreak": [
+    "head-to-head among tied teams",
+    "record vs top-seeded division team(s), progressing down",
+    "wins vs D-II opponents at or over .500",
+    "win pct vs D-II opponents under .500",
+    "coin toss"
+   ],
+   "confirmed": "Reviewed 12/16: handbook (2019-20 operating code, the latest posted) + 2026 bracket (id=187: top 6 per division, crossover QF, final in Erie at the West's top seed) match the model; 2027 bracket not posted; schedules matched to PSAC calendars (176 men + 176 women, 20-22 each by division crossovers)",
+   "site_div": "west",
+   "restart": true
+  },
+  "gac": {
+   "teams": 8,
+   "host": "first-neutral",
+   "source": "greatamericanconference.com/sports/2026/8/27/BB_0827261919.aspx + Bylaw 13; 2026 GAC bracket PDF: men + women 8 teams (1v8, 4v5, 2v7, 3v6), all games at Northside Arena, Fort Smith, Ark. (neutral). 2027 bracket not posted yet. Tie-breakers from GAC Bylaw 13 (all sports).",
+   "tiebreak": [
+    "two-way: head-to-head; 3+: win pct vs the other tied teams collectively",
+    "record vs common opponents in descending order from the top seed",
+    "coin flip"
+   ],
+   "restart": true,
+   "confirmed": "2026-27 GAC Championships page: 8 teams, Mar 2 opening round at higher seeds, semis + finals Mar 6-7 at Stride Bank Center, Enid, Okla. (neutral); tiebreakers GAC Bylaw 13"
+  },
+  "mid-america-intercollegiate": {
+   "teams": 10,
+   "host": "neutral",
+   "source": "themiaa.com/feature/2026-miaa-basketball-championships (2026 results confirm 10-team format at Kansas City); tiebreakers per the note; 2026 MIAA bracket release: top 10 men + women, all at Municipal Auditorium, Kansas City (neutral); opening round 8v9, 7v10; QF 1 v 8/9, 2 v 7/10, 4v5, 3v6; semis 1/8/9 side v 4/5, 2/7/10 side v 3/6; seeding by conference win pct (unbalanced 19-game schedule); tie-breakers from summary",
+   "tiebreak": [
+    "head-to-head (3+ tied: win pct among the tied group; back to step 1 when down to two)",
+    "record vs teams from the top of the standings down",
+    "KPI ranking (our power rating stands in)"
+   ],
+   "confirmed": "Reviewed 12/16: no 2027 bracket published yet, so the 2026 format stands (10 teams, Kansas City); tiebreakers h2h, vs teams top down, KPI",
+   "steps": [
+    "h2h",
+    "each_down"
+   ]
+  },
+  "nsic": {
+   "teams": 12,
+   "host": "first-neutral",
+   "source": "NSIC Men's Basketball Handbook 2026-27 (4.2-4.4 + Appendix MBB-B bracket): 12 teams by overall conference win pct (22 games); first round Feb 24 at 8, 5, 7, 6 seeds (8v9, 5v12, 7v10, 6v11; host = best conference record); QF Feb 27-28, semis Mar 1, final Mar 2 all at Sanford Pentagon, Sioux Falls; no reseeding",
+   "tiebreak": [
+    "head-to-head if two games played (3+ tied: only if all played equally; win pct in those games)",
+    "point rating system, conference games only (computed in each sim from that season's results)",
+    "head-to-head if one game played",
+    "record vs teams from the top of the standings down",
+    "point differential in conference games",
+    "coin flip"
+   ],
+   "steps": [
+    "h2h_if2",
+    "points",
+    "h2h",
+    "each_down"
+   ],
+   "restart": true,
+   "confirmed": "Reviewed 12/16: 2027 men's page (northernsun.org id=149) matches the handbook (12 by overall conference win pct, first round Feb 24 on campus, top 4 byes, Feb 27-Mar 2 at Sanford Pentagon); women's page (id=148) still blank, same handbook format assumed; schedules clean (22 each)"
+  },
+  "cacc": {
+   "teams": 8,
+   "host": "first-site",
+   "final_home": "holy-family",
+   "confirmed": "Reviewed 12/16: CACC 7/20/26 release confirms top 8, quarterfinals Mar 2 at higher seeds, semis + final Mar 6-7 at Holy Family (Holy Family gets home court if it plays); tiebreakers h2h, top-down, coin (from CACC seeding releases) = model default; schedule clean (20 each)",
+   "source": "CACC 2026-27 release (via Holy Family, 7/20/26): top 8; quarterfinals at higher seeds Mar 2; semis + final at Holy Family Mar 6-7",
+   "steps": [
+    "h2h",
+    "each_down"
+   ],
+   "tiebreak": [
+    "head-to-head",
+    "record vs teams from the top of the standings down",
+    "coin flip"
+   ]
+  },
+  "ccaa": {
+   "teams": 7,
+   "host": "site",
+   "final_home": "cal-st-san-bdino",
+   "bracket": [
+    [
+     "A6",
+     "A7"
+    ],
+    [
+     "A3",
+     "G1"
+    ],
+    [
+     "A4",
+     "A5"
+    ],
+    [
+     "A2",
+     "G2"
+    ],
+    [
+     "A1",
+     "G3"
+    ],
+    [
+     "G4",
+     "G5"
+    ]
+   ],
+   "confirmed": "2026-27 CCAA Manual v1.5 (12/14/26) SPR 2.3: 7 teams, top 2 byes, Mar 3-6 at Cal State San Bernardino; tiebreakers = default (h2h, then each team down the standings, groups as a block, coin toss)",
+   "source": "CCAA Manual SPR 2.3.2-2.3.6 (p.56-58) + goccaa.org 2027 tournament pages id=158/159: G1 6v7, G2 3 v G1, G3 4v5, G4 2 v G2, G5 1 v G3, G6 final; no host auto-bid"
+  },
+  "conference-carolinas": {
+   "teams": 12,
+   "host": "higher",
+   "seed": "rating",
+   "neutral_from": 7,
+   "neutral_games": [
+    1,
+    2,
+    3
+   ],
+   "divisions": {
+    "all": [
+     "barton",
+     "belmont-abbey",
+     "chowan",
+     "converse",
+     "emmanuel-ga",
+     "erskine",
+     "ferrum",
+     "francis-marion",
+     "king-tn",
+     "lees-mcrae",
+     "mount-olive",
+     "north-greenville",
+     "shorter",
+     "southern-wesleyan",
+     "unc-pembroke",
+     "young-harris"
+    ]
+   },
+   "bracket": [
+    [
+     "A9",
+     "A10"
+    ],
+    [
+     "A8",
+     "A11"
+    ],
+    [
+     "A7",
+     "A12"
+    ],
+    [
+     "A4",
+     "G1"
+    ],
+    [
+     "A5",
+     "G2"
+    ],
+    [
+     "A6",
+     "G3"
+    ],
+    [
+     "G4",
+     "G5"
+    ],
+    [
+     "A3",
+     "G6"
+    ],
+    [
+     "A1",
+     "G7"
+    ],
+    [
+     "A2",
+     "G8"
+    ],
+    [
+     "G9",
+     "G10"
+    ]
+   ],
+   "confirmed": "2027 CC men's + women's bracket pages (ids 64, 65): 12 teams; rd 1 Feb 28 at the 4/5/6 seed waiting (neutral), rd 2 Mar 1 at seeds 4-6, quarters Mar 5 + semis Mar 6 + final Mar 7 at Jerry Richardson Indoor Stadium; seeded by KPI (rating stands in). If the tournament winner is ineligible for the NCAA automatic bid, the runner-up takes it (CC rules).",
+   "source": "conferencecarolinas.com/tournaments/brackets/2027-Conference-Carolinas-Womens-Basketball-Championship/65 and .../2027-Conference-Carolinas-Mens-Basketball-Championship/64 (9v10 at #4 seed; pairings match 2026); 2026 CC bracket release: 12 teams seeded by KPI; 1-2 bye to semis, 3 to quarters; rounds 1-2 at seeds 4-6; quarters on at Jerry Richardson Indoor Stadium (Spartanburg) through 2030",
+   "aq_ineligible": "runner-up"
+  },
+  "ecc": {
+   "teams": 6,
+   "host": "top",
+   "steps": [
+    "h2h",
+    "each_down",
+    "road_pct"
+   ],
+   "npi": true,
+   "confirmed": "2027 ECC men's championship page: 6 teams (No. 1-6), Mar 3-7, first round at No. 3 and No. 4 seeds, semis + final at No. 1 seed; tiebreakers from ECC MBB Championship Tiebreakers page",
+   "source": "eccsports.org/feature/2027_Mens_Basketball_Championship; 2026 ECC bracket release: first round at campus sites, semis + final at the top seed; eccsports.org/sports/2023/9/12/MBB_0912235450.aspx: h2h (mini-conference), vs higher seeds down, conf road record, road vs higher seeds (skipped), NPI before final date"
+  },
+  "g-mac": {
+   "teams": 8,
+   "host": "top-alive",
+   "seed": "prs",
+   "confirmed": "2026-27 G-MAC championship page (id 269): 8 teams by Point Rating System, Mar 2-6, quarters at higher seed, semis + final at highest remaining seed; PRS table + tiebreaks (h2h, h2h down PRS order, D-II record -> rating stand-in, coin toss) from G-MAC PRS release",
+   "source": "greatmidwestsports.com/tournaments/?id=269; greatmidwestsports.com/news/2020/1/2/mens-basketball-great-midwest-introduces-new-basketball-point-rating-system.aspx (points identical to GLVC PRS); 2026 games: quarterfinals at higher seeds; semis + final at one top seed's gym (Walsh men, Northwood women)"
+  },
+  "gliac": {
+   "teams": 8,
+   "host": "top-alive",
+   "confirmed": "2027 GLIAC men + women: 8 of 11, Mar 3 quarters at top-4 seeds, semis Mar 6 + final Mar 7 at the highest remaining seed; tiebreakers h2h, vs teams from the top down (tied group as a block), coin flip = model default",
+   "source": "flohoops.com/articles/16243686-what-to-know-about-2026-27-gliac-womens-basketball; 2026 GLIAC field release: top 8, quarterfinals at campus sites, semis + final at the highest remaining seed"
+  },
+  "glvc": {
+   "teams": 8,
+   "host": "neutral",
+   "seed": "prs",
+   "steps": [
+    "h2h",
+    "each_down"
+   ],
+   "confirmed": "2027-2029 at St. Joseph Civic Arena, St. Joseph, Mo. (neutral; 16 teams = 8 men + 8 women, 14 games = 7 each); PRS table + tiebreaks from 1/2025 GLVC release",
+   "source": "glvcsports.com/news/2025/10/8/...2027-2029-glvc-basketball-championship-tournaments.aspx; glvcsports.com/news/2025/1/14/...point-rating-system...enters-year-eight.aspx; GLVC PRS release (1/2025) + 2026 field release: top 8 by Point Rating System, all games at one site; ties: head-to-head, then vs others in PRS order"
+  },
+  "great-northwest": {
+   "teams": 6,
+   "host": "site",
+   "final_home": "northwest-nazarene",
+   "confirmed": "2027 GNAC men's + women's championship pages (ids 51, 52): top 6, 1-2 byes to semis, 3v6 + 4v5 quarters, Mar 4-6 at Johnson Sports Center, Northwest Nazarene (Nampa, Idaho); host gets no automatic spot",
+   "source": "gnacsports.com/tournaments/?id=51 and ?id=52; 2026 GNAC release: top 6, all games at Western Washington's Carver Gym"
+  },
+  "gulf-south": {
+   "teams": 8,
+   "host": "higher",
+   "confirmed": "2027 GSC men's championship page (id 257) + 9/24/26 schedule release: men + women, top 8, Mar 1 / 4 / 7, higher seed hosts every round; 20-game double round robin, 11 teams",
+   "source": "gscsports.org/news/2026/9/23/gsc-announces-2026-27-mens-and-womens-basketball-conference-schedule.aspx; gscsports.org/tournaments/?id=257&path=mbball; 2026 GSC: top 8, every game at the higher seed (final at No. 1 West Alabama)"
+  },
+  "lone-star": {
+   "teams": 9,
+   "host": "higher",
+   "neutral_from": 2,
+   "bracket": [
+    [
+     "A8",
+     "A9"
+    ],
+    [
+     "A1",
+     "G1"
+    ],
+    [
+     "A4",
+     "A5"
+    ],
+    [
+     "A2",
+     "A7"
+    ],
+    [
+     "A3",
+     "A6"
+    ],
+    [
+     "G2",
+     "G3"
+    ],
+    [
+     "G4",
+     "G5"
+    ],
+    [
+     "G6",
+     "G7"
+    ]
+   ],
+   "confirmed": "FloHoops 2026-27 LSC men's preview (10/9/26): 9 teams, 8 v 9 first round at the No. 8 seed, then 8-team bracket Mar 5-7 at Comerica Center, Frisco; women assumed same; 17 teams, 20 conference games; tiebreakers = LSC general policy (no basketball exception): h2h (3+: wins vs tied group), then vs conference teams from the top seed down, coin flip = model default",
+   "source": "lonestarconference.org/sports/2014/10/27/GEN_1027141830.aspx (LSC Tiebreaker Policy); flohoops.com/articles/16235674-5-things-to-know-about-lsc-mens-basketball-in-2026-2027; 2026 LSC: top 8 by conference standings, all games at Comerica Center, Frisco"
+  },
+  "ne10": {
+   "teams": 7,
+   "host": "higher",
+   "steps": [
+    "h2h",
+    "each_down"
+   ],
+   "confirmed": "Reviewed 12/16: 7 teams, 1 seed bye, 2v7 3v6 4v5, higher seed hosts every game; tiebreakers h2h (3+: mini-conference), vs teams top down, coin flip; schedules matched to northeast10.org calendars (90 + 90 games, 18 each)",
+   "source": "2026 NE10 bracket release: 7 teams, top seed bye, every game at the higher seed; ties by record vs highest-placed teams"
+  },
+  "pacwest": {
+   "teams": 6,
+   "host": "neutral",
+   "confirmed": "Reviewed 12/16: 2026 format (no 2027 page yet); tiebreakers per Basketball Regulations 3.3 = model default; schedules matched to thepacwest.com calendars (90 + 90, 18 each)",
+   "source": "thepacwest.com/tournaments/?id=213 (2026): 6 teams, Mar 5-7 at Golden Gymnasium (Point Loma), 3v6 + 4v5, then 2 v 3/6 and 1 v 4/5; 2026 PacWest: top 6 at one site (Point Loma's Golden Gym); tiebreakers: PacWest Basketball Regulations 3.3 (thepacwest.com MBB_0807141214)",
+   "steps": [
+    "h2h",
+    "each_down"
+   ],
+   "tiebreak": [
+    "head-to-head (3+ tied: win pct among the tied group)",
+    "record vs teams from the top of the standings down (3+ tied compared as a group)",
+    "coin flip"
+   ]
+  },
+  "peach-belt": {
+   "teams": 8,
+   "host": "top-alive",
+   "confirmed": "Reviewed 12/16: format confirmed for 2027; tiebreakers not published (model default); schedules matched to PBC calendars (3 games added; 20 each) If the tournament winner is ineligible for the NCAA automatic bid (Middle Georgia State, provisional), the runner-up takes it (assumed; no PBC rule found).",
+   "source": "PBC 2026-27 championships schedule (peachbeltconference.org 6/17/2026): top 8 men + women; QF Mar 3 at higher seeds; Final Four Mar 6-7 at the highest remaining seed. PBC Bylaws (May 2024) have no basketball tiebreakers",
+   "steps": [
+    "h2h",
+    "each_down"
+   ],
+   "aq_ineligible": "runner-up"
+  },
+  "rmac": {
+   "teams": 8,
+   "host": "top-alive",
+   "confirmed": "Reviewed 12/16: 2027 format confirmed (8 of 15; QF at top 4; semis + final at highest remaining seed); tiebreakers h2h, Performance Indicator, top-down, coin; schedules matched to RMAC calendars (150 men + 150 women, 20 each)",
+   "source": "rmacsports.org/tournaments/?id=296 + 297 (2027 men + women: QF Mar 2 at top-4 seeds, semis Mar 5 + final Mar 6 at the highest remaining seed's gym); RMAC Manual (Jan 2026) 3.3.2.4 (15 teams -> 8), 5.7, Appendix 1A + 1E",
+   "steps": [
+    "h2h",
+    "pi",
+    "each_down"
+   ],
+   "tiebreak": [
+    "head-to-head (3+: a team that swept / was swept by all the others moves to the top / bottom; two left: head-to-head again)",
+    "RMAC Performance Indicator (conference games: result, site, opponent's win pct band)",
+    "record vs teams from the top of the standings down",
+    "coin flip"
+   ]
+  },
+  "sac": {
+   "teams": 8,
+   "host": "neutral",
+   "confirmed": "Reviewed 12/16: 8 teams, all games at Rock Hill (2027 bracket PDF; policies' 'QF at higher seed' line is outdated); tiebreakers h2h, top-down, coin = model default; schedule clean (22 each)",
+   "source": "SAC 2026-27 men's bracket (thesac.com id=462): QF Mar 3/4, SF Mar 5, F Mar 6, all Rock Hill, S.C.; 1v8 4v5 / 2v7 3v6. SAC Men's + Women's Basketball Policies (Sept 2026 posting) 8-A..C: top 8, Rock Hill Sports & Event Center 2026-28",
+   "steps": [
+    "h2h",
+    "each_down"
+   ],
+   "tiebreak": [
+    "head-to-head among the tied teams (3+: restart once a team is placed or dropped)",
+    "record vs conference teams from the top seed down",
+    "coin flip / random draw"
+   ]
+  },
+  "siac": {
+   "teams": 12,
+   "host": "higher",
+   "neutral_from": 5,
+   "divisions": {
+    "east": [
+     "albany-st-ga",
+     "allen",
+     "benedict",
+     "clark-atlanta",
+     "edward-waters",
+     "fort-valley-st",
+     "morehouse",
+     "savannah-st"
+    ],
+    "west": [
+     "central-st-oh",
+     "kentucky-st",
+     "lane",
+     "lemoyne-owen",
+     "miles",
+     "spring-hill",
+     "tuskegee"
+    ]
+   },
+   "bracket": [
+    [
+     "W4",
+     "E5"
+    ],
+    [
+     "E3",
+     "W6"
+    ],
+    [
+     "W3",
+     "E6"
+    ],
+    [
+     "E4",
+     "W5"
+    ],
+    [
+     "E1",
+     "G1"
+    ],
+    [
+     "W2",
+     "G2"
+    ],
+    [
+     "E2",
+     "G3"
+    ],
+    [
+     "W1",
+     "G4"
+    ],
+    [
+     "G5",
+     "G6"
+    ],
+    [
+     "G7",
+     "G8"
+    ],
+    [
+     "G9",
+     "G10"
+    ]
+   ],
+   "seed": "division",
+   "div_by": "conf",
+   "steps": [
+    "h2h",
+    "each_down",
+    "overall_pct"
+   ],
+   "source": "thesiac.com/tournaments/?id=129 (2027: first round Feb 27 at higher seeds; QF-final Mar 3-6 at The Arena at Southlake, Morrow, Ga.); 2026 bracket (id=106 + 2026 SIAC Basketball Championship Media Guide p61): top 6 per division, E5 at W4, W6 at E3, E6 at W3, W5 at E4; QF E1 v W4/E5, W2 v E3/W6, E2 v W3/E6, W1 v E4/W5; no reseeding. Divisions from the 2026 seeds (Morehouse men only); seeding (conference record within each division) + tiebreakers from the SIAC's 2022 bracket release (thesiac.com news 2/27/2022)",
+   "tiebreak": [
+    "head-to-head",
+    "win pct vs the next-highest finishing team, on down",
+    "overall win pct vs Division II teams (all games on the board stand in)",
+    "draw"
+   ],
+   "confirmed": "Reviewed 12/16: 2027 sites confirmed (first round Feb 27 at higher seeds; Southlake Mar 3-6); bracket + divisions from 2026; seeding by conference record within division + tiebreakers from the SIAC's 2022 release; women's schedule fixed (24 each)"
+  },
+  "sunshine-state": {
+   "teams": 8,
+   "host": "higher",
+   "confirmed": "Reviewed 12/16: 2026 format (8 of 11, 1v8 4v5 3v6 2v7, higher seed hosts, no reseeding); no 2027 bracket or published tiebreakers yet, so head-to-head then model default; schedule clean (20 each)",
+   "source": "2026 SSC: top 8, every game on campus at the higher seed",
+   "steps": [
+    "h2h",
+    "each_down"
+   ]
+  }
+ },
+ "d3": {
+  "american-rivers": {
+   "teams": 6,
+   "host": "higher",
+   "source": "2027 tournament pages + sport regulations: top 6, 3v6/4v5, higher seed hosts every round",
+   "tiebreak": [
+    "head-to-head",
+    "record vs teams from 1st place down",
+    "conference road record",
+    "last 7 games",
+    "coin flip (3-way: odd team gets higher seed)"
+   ],
+   "restart": true
+  },
+  "asc": {
+   "teams": 6,
+   "host": "top",
+   "source": "2027 ASC championship pages (men id=206, women id=205): 5v4 at #4, 6v3 at #3, semis + final at #1",
+   "tiebreak": [
+    "head-to-head (combined if 3+)",
+    "record vs conference teams from the top seed down",
+    "point margin between tied teams (cap 10)",
+    "point margin vs conference teams from the top down (cap 10)",
+    "coin toss"
+   ],
+   "restart": true
+  },
+  "amcc": {
+   "teams": 6,
+   "host": "top",
+   "source": "2027 AMCC winter championships page (men + women): 6v3/5v4 at higher seed, semis at #1; 2026 final at #1; if an NCAA-ineligible school (Carlow: provisional year 3) wins, the runner-up takes the bid (assumed)",
+   "tiebreak": null,
+   "aq_ineligible": "runner-up"
+  },
+  "atlantic-east": {
+   "teams": 4,
+   "host": "higher",
+   "source": "2026-27 AEC MBB + WBB sport codes: top 4, #1 hosts #4, #2 hosts #3, final at highest remaining seed",
+   "tiebreak": [
+    "head-to-head (best record vs each tied team if 3+)",
+    "record vs conference teams from the top seed down",
+    "point margin between tied teams (cap 12)",
+    "NPI",
+    "result vs common non-conference opponent at common site",
+    "result vs common non-conference opponent",
+    "coin flip"
+   ],
+   "restart": true,
+   "npi": true
+  },
+  "centennial": {
+   "teams": 6,
+   "host": "higher",
+   "source": "2026-27 Centennial manual, MBB + WBB: 6 at 3, 5 at 4; semis at #1 and #2; final at highest remaining seed; standings by win pct (unbalanced schedule)",
+   "tiebreak": [
+    "head-to-head win pct among tied teams",
+    "win pct vs teams in descending order of standing",
+    "NPI at end of conference regular season",
+    "coin flip (last playoff spot: tiebreaker game instead)"
+   ],
+   "restart": true,
+   "npi": true
+  },
+  "cunyac": {
+   "teams": 6,
+   "host": "final-site",
+   "final_home": "brooklyn",
+   "source": "2027 CUNYAC MBB (id=1360) + WBB (id=1361) pages: 6 at 3, 5 at 4; semis at higher seeds; final at Brooklyn West Quad Gym; tie-breakers from 2026-27 CUNYAC operating manual Section 2",
+   "tiebreak": [
+    "head-to-head among tied teams",
+    "combined record vs all teams seeded above the tie",
+    "record vs conference teams from the top down",
+    "record vs common non-conference opponents",
+    "record vs NCAA regionally ranked teams",
+    "NPI",
+    "coin flip (last seed: playoff game)"
+   ],
+   "restart": true,
+   "steps": [
+    "h2h",
+    "above_combined",
+    "each_down"
+   ],
+   "npi": true
+  },
+  "c2c/men": {
+   "teams": 6,
+   "host": "site",
+   "final_home": "chris-newport",
+   "source": "2027 C2C MBB championship page: 6 teams (4v5, 3v6; #1/#2 byes), all games at Christopher Newport (Freeman Center), Feb 25-27; seeding per C2C handbook Q&A; if an NCAA-ineligible school (JWU Charlotte, Regent: provisional) wins, the runner-up takes the bid (assumed)",
+   "tiebreak": [
+    "none: seeded by D3Datacast custom ratings (our power rating as stand-in), not standings; host school always invited"
+   ],
+   "seed": "rating",
+   "host_in": true,
+   "aq_ineligible": "runner-up"
+  },
+  "c2c/women": {
+   "teams": 6,
+   "host": "site",
+   "final_home": "uc-santa-cruz",
+   "source": "2027 C2C WBB championship page: 6 teams (4v5, 3v6; #1/#2 byes), all games at UC Santa Cruz, Feb 25-27; seeding per C2C handbook Q&A; if an NCAA-ineligible school (JWU Charlotte, Regent: provisional) wins, the runner-up takes the bid (assumed)",
+   "tiebreak": [
+    "none: seeded by D3Datacast custom ratings (our power rating as stand-in), not standings; host school always invited"
+   ],
+   "seed": "rating",
+   "host_in": true,
+   "aq_ineligible": "runner-up"
+  },
+  "cciw/men": {
+   "teams": 6,
+   "host": "top",
+   "source": "2027 CCIW MBB page (id=102): top 6; 3v6 at #3, 4v5 at #4; #1 hosts semis + final; tie-breakers from CCIW Tiebreaker Procedures page (id=616)",
+   "tiebreak": [
+    "head-to-head (cumulative among all tied teams)",
+    "record vs teams above the tie, one at a time from the top",
+    "record vs each next place down",
+    "conference road record",
+    "record in last 7 conference games",
+    "point spread in head-to-head games",
+    "coin toss"
+   ],
+   "restart": true
+  },
+  "cciw/women": {
+   "teams": 6,
+   "host": "higher",
+   "source": "2027 CCIW WBB page (id=101): top 6; #1/#2 byes; higher seed hosts every game; tie-breakers from CCIW Tiebreaker Procedures page (id=616)",
+   "tiebreak": [
+    "head-to-head (cumulative among all tied teams)",
+    "record vs teams above the tie, one at a time from the top",
+    "record vs each next place down",
+    "conference road record",
+    "record in last 7 conference games",
+    "point spread in head-to-head games",
+    "coin toss"
+   ],
+   "restart": true
+  },
+  "ccs": {
+   "teams": 6,
+   "host": "top",
+   "source": "2026 CCS men's release (Feb 23, 2026): 6 teams, #1/#2 byes; quarters 3v6 + 4v5 at the higher seed, semis (1 v 4/5, 2 v 3/6) + final at the #1 seed (Maryville); tie for 5/6 broken head-to-head. 2026-27 members: Maryville left for the SAA, Wesleyan (GA) has no D-III games, so 6 men's teams (all make it) and 7 women's; CCS Constitution & Bylaws (June 2024) Art. 21 C: tournament winner = NCAA AQ, runner-up if it cannot go; D: campus tournament at the highest seed (next highest if it declines); provisional members skip CCS tournaments until active; tiebreakers live in the sport handbook (not posted)",
+   "tiebreak": [
+    "head-to-head (mini-conference record if 3+ tied)",
+    "record vs teams down the standings",
+    "NPI"
+   ],
+   "confirmed": "checked 12/16 against the 2026 release (no 2026-27 CCS document yet); 2027 format assumed unchanged",
+   "npi": true,
+   "aq_ineligible": "runner-up"
+  },
+  "cne": {
+   "teams": 6,
+   "host": "higher",
+   "source": "2027 CNE MBB (id=62) + WBB (id=67) pages: top 6; 3 hosts 6, 4 hosts 5; #1/#2 host semis; final at highest remaining seed",
+   "tiebreak": null
+  },
+  "empire-8": {
+   "teams": 8,
+   "host": "higher",
+   "source": "2026-27 Empire 8 Championship Dates & Sites: MBB + WBB 8 teams, higher seed hosts all seven games (Feb 20, 24, 27); tie-breakers from Empire 8 Conference Tiebreakers page (format text there is older 6-team; 2026-27 dates page governs)",
+   "tiebreak": [
+    "head-to-head",
+    "record vs finishers in descending order from 1st place (tied pairs taken together)",
+    "road record vs conference opponents",
+    "NCAA strength of schedule index within region"
+   ],
+   "restart": true
+  },
+  "great-northeast": {
+   "teams": 8,
+   "host": "higher",
+   "source": "thegnac.com/tournaments/wbkb/2025-26/Tournament_Info + 2024-25/Tournament_Info (tiebreak list); search summary of 2026-27 GNAC championship dates (site 503): 8 teams, top 4 host QF Feb 23, highest remaining seeds host SF Feb 25 + final Feb 27",
+   "tiebreak": [
+    "conference wins",
+    "head-to-head (combined if 3+)",
+    "record vs highest-ranked conference teams",
+    "record vs common opponents",
+    "overall winning percentage",
+    "coin toss"
+   ],
+   "restart": true,
+   "confirmed": "checked 12/16: 8 teams, 1v8/2v7/3v6/4v5, higher seed hosts every round (2026 format); tiebreakers per GNAC list (common-opponent step not modeled); 2026-27 schedules matched to thegnac.com (men + women 104 games, 16 each)",
+   "steps": [
+    "h2h",
+    "each_down",
+    "overall_pct"
+   ]
+  },
+  "hcac": {
+   "teams": 6,
+   "host": "seed1",
+   "source": "2027 HCAC MBB (id=146) + WBB (id=147) pages: top 6; QF 6v3, 5v4, semis, final all hosted by #1 seed, Feb 26-28",
+   "tiebreak": [
+    "head-to-head",
+    "NCAA Power Index (latest NPI)"
+   ],
+   "steps": [
+    "h2h"
+   ],
+   "confirmed": "checked 12/16: 2027 HCAC tournament pages = 6 teams, every game at the #1 seed, Feb 26-28 (2026 was 8 teams at campus sites); tiebreakers h2h then latest NPI; schedules full double round robin (18 each)",
+   "npi": true
+  },
+  "landmark": {
+   "teams": 6,
+   "host": "higher",
+   "source": "2026-27 Landmark championship schedule + MBB page (id=223): 6 at 3, 5 at 4 (Feb 23); semis at #1/#2 (Feb 25); final at highest remaining seed (Feb 27). WBB page (id=224) not yet posted; schedule page shows same format",
+   "tiebreak": [
+    "head-to-head among all tied teams",
+    "record vs remaining teams from No. 1 down",
+    "NCAA NPI at time of selections",
+    "head-to-head in all regular-season games",
+    "vs common non-conference opponents, same site",
+    "vs common non-conference opponents, different site",
+    "conference road win pct",
+    "coin flip"
+   ],
+   "restart": true,
+   "npi": true
+  },
+  "liberty-league": {
+   "teams": 6,
+   "host": "higher",
+   "source": "2026-27 Liberty League Championships page: MBB + WBB 6-team; 1st round at #3/#4 (Feb 23), semis at higher seeds (Feb 26), final at highest remaining seed (Feb 28)",
+   "tiebreak": null
+  },
+  "little-east": {
+   "teams": 6,
+   "host": "higher",
+   "source": "2026-27 LEC dates page (Feb 23 / 25 / 27, no format) + 2026 LEC MBB bracket (id=91): 6 teams, 6 at 3, 5 at 4, semis at #1/#2, final at #1 (highest remaining)",
+   "tiebreak": null,
+   "confirmed": "checked 12/16 against the 2026 LEC tournament page: 6 teams, 3v6 + 4v5 at the higher seed, semis at #1/#2, final at the highest seed left (2026 dates moved for a winter storm; the page's game list is a leftover baseball template); tiebreakers not published (default); schedules full double round robin (16 each)"
+  },
+  "mac-commonwealth": {
+   "teams": 5,
+   "host": "higher",
+   "source": "2027 MAC Commonwealth/Freedom MBB+WBB pages (ids 450-453): one First Round game (Feb 22), two semifinals (Feb 24), final (Feb 27); every game at the higher seed. 5-team bracket confirmed (expanded from 4 in 2025-26); tie-breakers from MAC Fact Book '9. Tiebreakers' PDF (all sports)",
+   "tiebreak": [
+    "head-to-head among tied teams (conference games)",
+    "record vs conference teams starting with #1, then #2, etc.",
+    "point differential among tied teams (max 15 per game)",
+    "point differential vs conference teams starting with #1 (max 15 per game)"
+   ],
+   "confirmed": true,
+   "restart": true
+  },
+  "mac-freedom": {
+   "teams": 5,
+   "host": "higher",
+   "source": "2027 MAC Commonwealth/Freedom MBB+WBB pages (ids 450-453): one First Round game (Feb 22), two semifinals (Feb 24), final (Feb 27); every game at the higher seed. 5-team bracket confirmed (expanded from 4 in 2025-26); tie-breakers from MAC Fact Book '9. Tiebreakers' PDF (all sports)",
+   "tiebreak": [
+    "head-to-head among tied teams (conference games)",
+    "record vs conference teams starting with #1, then #2, etc.",
+    "point differential among tied teams (max 15 per game)",
+    "point differential vs conference teams starting with #1 (max 15 per game)"
+   ],
+   "confirmed": true,
+   "restart": true
+  },
+  "mascac": {
+   "teams": 6,
+   "host": "higher",
+   "confirmed": "best available (from 2026 games; no 2027 document found)",
+   "source": "2026 games: 3v6/4v5 first round, semis at 1-2, final at the higher seed"
+  },
+  "miac": {
+   "teams": 6,
+   "host": "higher",
+   "confirmed": "best available (from 2026 games; no 2027 document found)",
+   "source": "2026 games: first round at 3-4, semis at 1-2, final at the higher seed"
+  },
+  "michigan-intercol. ath. assn.": {
+   "teams": 6,
+   "host": "top",
+   "confirmed": "best available (from 2026 games; no 2027 document found)",
+   "source": "2026 games: first round at higher seeds, semis + final at the #1 seed (Hope men, Trine women)"
+  },
+  "mwc": {
+   "teams": 4,
+   "host": "seed1",
+   "confirmed": "best available (from 2026 games; no 2027 document found)",
+   "source": "2026 games: 4 teams, all at the #1 seed (Grinnell men, Ripon women)"
+  },
+  "nacc": {
+   "teams": 8,
+   "host": "higher",
+   "confirmed": "best available (from 2026 games; no 2027 document found)",
+   "source": "2026 games: quarterfinals, semis and final at the higher seed"
+  },
+  "ncac": {
+   "teams": 6,
+   "host": "top",
+   "confirmed": "best available (2026 format)",
+   "source": "2026 NCAC release: first round at higher seeds; regular-season champion (#1) hosts the final four"
+  },
+  "nescac": {
+   "teams": 8,
+   "host": "top",
+   "confirmed": "best available (from 2026 games; no 2027 document found)",
+   "source": "2026 games: quarterfinals at higher seeds, semis + final at the #1 seed (Wesleyan men, Bowdoin women)"
+  },
+  "newmac/men": {
+   "teams": 6,
+   "host": "higher",
+   "confirmed": "best available (from 2026 games; no 2027 document found)",
+   "source": "2026 games: 6 teams, every game at the higher seed"
+  },
+  "newmac/women": {
+   "teams": 8,
+   "host": "higher",
+   "confirmed": "best available (from 2026 games; no 2027 document found)",
+   "source": "2026 games: 8 teams, every game at the higher seed"
+  },
+  "njac": {
+   "teams": 6,
+   "host": "higher",
+   "confirmed": "best available (2026 format)",
+   "source": "2026 NJAC: top 2 byes, quarterfinals 4v5/3v6 at higher seeds, semis + final at the higher seed (final at No. 1 Montclair St.)"
+  },
+  "north-atlantic": {
+   "teams": 6,
+   "host": "higher",
+   "confirmed": "best available (2026 format)",
+   "source": "2026 NAC preview: 6 seeds, top 2 byes, every game at the higher seed (final at No. 1 UMF)"
+  },
+  "nwc": {
+   "teams": 4,
+   "host": "seed1",
+   "confirmed": "best available (from 2026 games; no 2027 document found)",
+   "source": "2026 games: 4 teams, all at the #1 seed (Whitworth men, Whitman women)"
+  },
+  "oac": {
+   "teams": 8,
+   "host": "higher",
+   "confirmed": "best available (from 2026 games; no 2027 document found)",
+   "source": "2026 games: quarterfinals, semis and final at the higher seed"
+  },
+  "odac": {
+   "teams": 8,
+   "host": "first-neutral",
+   "confirmed": "best available (2026 format)",
+   "source": "2026 ODAC: quarterfinals at top-4 seeds, semis + final at Salem Civic Center"
+  },
+  "pac": {
+   "teams": 8,
+   "host": "higher",
+   "divisions": {
+    "north": [
+     "allegheny",
+     "geneva",
+     "grove-city",
+     "hiram",
+     "thiel",
+     "westminster-pa"
+    ],
+    "south": [
+     "bethany-wv",
+     "chatham",
+     "franciscan",
+     "saint-vincent",
+     "st-francis-pa",
+     "wash-jeff",
+     "waynesburg"
+    ]
+   },
+   "bracket": [
+    [
+     "S1",
+     "N4"
+    ],
+    [
+     "N2",
+     "S3"
+    ],
+    [
+     "N1",
+     "S4"
+    ],
+    [
+     "S2",
+     "N3"
+    ],
+    [
+     "G1",
+     "G2"
+    ],
+    [
+     "G3",
+     "G4"
+    ],
+    [
+     "G5",
+     "G6"
+    ]
+   ],
+   "confirmed": "best available (2026 format; St. Francis (PA) division assumed South)",
+   "source": "2026 PAC release: top 4 per division; S1-N4, N2-S3, N1-S4, S2-N3; every game at the higher seed (ties: better conference record)"
+  },
+  "saa": {
+   "teams": 6,
+   "host": "site",
+   "final_home": "berry",
+   "confirmed": "best available (from 2026 games; no 2027 document found)",
+   "source": "2026 games: 6 teams, all at Berry's Cage Center (2027 site not found)"
+  },
+  "scac": {
+   "teams": 6,
+   "host": "site",
+   "final_home": "hendrix",
+   "confirmed": "best available (from 2026 games; no 2027 document found)",
+   "source": "2026 SCAC: 6 teams, all at Hendrix (2027 site not found)"
+  },
+  "sciac": {
+   "teams": 5,
+   "host": "higher",
+   "confirmed": "best available (2026 format)",
+   "source": "2026 SCIAC: 5 teams, 4v5 first round, semis at 1-2, final at the highest remaining seed"
+  },
+  "skyline": {
+   "teams": 8,
+   "host": "higher",
+   "confirmed": "best available (from 2026 games; no 2027 document found)",
+   "source": "2026 games: quarterfinals, semis and final at the higher seed"
+  },
+  "sliac": {
+   "teams": 6,
+   "host": "top",
+   "confirmed": "best available (from 2026 games; no 2027 document found)",
+   "source": "2026 games: first round at higher seeds, semis + final at the #1 seed (Webster)"
+  },
+  "sunyac": {
+   "teams": 6,
+   "host": "top",
+   "confirmed": "best available (from 2026 games; no 2027 document found)",
+   "source": "2026 games: first round at higher seeds, semis + final at one top seed's gym"
+  },
+  "uaa": {
+   "teams": 1,
+   "host": "higher",
+   "confirmed": true,
+   "source": "No tournament: the regular-season champion takes the AQ"
+  },
+  "umac": {
+   "teams": 4,
+   "host": "higher",
+   "confirmed": "best available (2026 format)",
+   "source": "2026 UMAC: 4 teams, semis + final at the higher seed"
+  },
+  "united-east": {
+   "teams": 10,
+   "host": "higher",
+   "confirmed": "best available (2026 format)",
+   "source": "2026 United East: 10 teams (7v10, 8v9 first round), every game at the higher seed; if an NCAA-ineligible school (Penn State Brandywine: provisional) wins, the runner-up takes the bid (assumed)",
+   "aq_ineligible": "runner-up"
+  },
+  "usa-south/men": {
+   "teams": 6,
+   "host": "higher",
+   "confirmed": "best available (from 2026 games; no 2027 document found)",
+   "source": "2026 games: 6 teams, every game at the higher seed"
+  },
+  "usa-south/women": {
+   "teams": 8,
+   "host": "higher",
+   "confirmed": "best available (from 2026 games; no 2027 document found)",
+   "source": "2026 games: 8 teams, every game at the higher seed"
+  },
+  "wiac": {
+   "teams": 6,
+   "host": "higher",
+   "confirmed": "best available (from 2026 games; no 2027 document found)",
+   "source": "2026 games: first round at 3-4, semis at 1-2, final at the higher seed"
+  }
+ }
+}
