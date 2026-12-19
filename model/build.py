@@ -257,7 +257,7 @@ def needs_build(board):
 
 
 # simulated seasons per division (D-II feeds the GDN app)
-BOARD_SIMS = {"d2": 5000, "d3": 0}   # 0 = paused: the board keeps its last build
+BOARD_SIMS = {"d2": 10000, "d3": 0}   # 0 = paused: the board keeps its last build
 
 
 def main():
