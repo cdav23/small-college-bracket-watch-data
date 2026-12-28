@@ -253,7 +253,8 @@ def needs_build(board):
         return True
     now = datetime.now(ET)
     built = datetime.fromisoformat(old["updated"]).astimezone(ET)
-    return now.hour >= 6 and built.date() < now.date()
+    # only a build from 6 AM on counts as the morning build
+    return now.hour >= 6 and built < now.replace(hour=6, minute=0, second=0, microsecond=0)
 
 
 # simulated seasons per division (D-II feeds the GDN app)
