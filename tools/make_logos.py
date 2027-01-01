@@ -15,7 +15,7 @@ BADGE = {"lane": ("LC", "FFFFFF", "C41B31"), "tex-am-kingsville": ("JAV", "FFC72
          "pittsburg-st": ("PSU", "FFC72C", "B5121B"), "okla-christian": ("OC", "FFFFFF", "9E1B32"),
          "dallas-baptist": ("DBU", "FFFFFF", "1D4F91"), "colo-christian": ("CCU", "FFFFFF", "2F5DA8"),
          "cal-st-east-bay": ("EB", "FFFFFF", "C8102E"), "metro-st": ("RR", "FFFFFF", "C8102E"),
-         "jamestown": ("UJ", "000000", "FF7F00")}
+         "jamestown": ("UJ", "000000", "FF7F00"), "shawnee-st": ("SSU", "FFFFFF", "284379")}
 _G = ("A .#. #.# ### #.# #.#|B ##. #.# ##. #.# ##.|C .## #.. #.. #.. .##|D ##. #.# #.# #.# ##.|E ### #.. ##. #.. ###|"
       "J ..# ..# ..# #.# .#.|K #.# #.# ##. #.# #.#|L #.. #.. #.. #.. ###|O .#. #.# #.# #.# .#.|"
       "P ##. #.# ##. #.. #..|S .## #.. .#. ..# ##.|U #.# #.# #.# #.# ###|R ##. #.# ##. #.# #.#|V #.# #.# #.# .#. .#.")
