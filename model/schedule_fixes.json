@@ -38,6 +38,11 @@
     "hs": 56,
     "as": 94,
     "_why": "Dec 16 Embry-Riddle 94, P.R.-Bayamon 56 (erauathletics.com schedule); NCAA scoreboard never marked it final"
+   },
+   "6677750": {
+    "hs": 88,
+    "as": 96,
+    "_why": "Dec 31 Michigan Tech 96, Ferris St. 88 (both school schedules); NCAA scoreboard never marked it final"
    }
   },
   "add": [
@@ -95,10 +100,29 @@
    "6659553": {
     "swap": true,
     "_why": "Feb 20: NE10 calendar has Franklin Pierce at Assumption"
+   },
+   "6656492": {
+    "hs": 63,
+    "as": 78,
+    "_why": "Dec 31 Michigan Tech 78, Ferris St. 63 (ferrisstatebulldogs.com); NCAA scoreboard never marked it final"
+   },
+   "6657305": {
+    "hs": 60,
+    "as": 79,
+    "_why": "Dec 16 McKendree 79, P.R.-Bayamon 60 (mckbearcats.com); NCAA scoreboard never marked it final"
+   },
+   "6657306": {
+    "hs": 41,
+    "as": 87,
+    "_why": "Dec 17 McKendree 87, P.R.-Mayaguez 41 (mckbearcats.com); NCAA scoreboard never marked it final"
    }
   },
   "drop": {
-   "6657174": "Dec 31 UT Permian Basin at UT Tyler: not on the LSC calendar"
+   "6657174": "Dec 31 UT Permian Basin at UT Tyler: not on the LSC calendar",
+   "6659061": "Nov 24 Flagler at Florida Tech: canceled (flaglerathletics.com)",
+   "6659841": "Nov 13 Benedict at Virginia Union: not on either school's schedule",
+   "6659842": "Nov 14 Benedict at Bluefield St.: not on Benedict's schedule",
+   "6658280": "Nov 25 Spring Hill at Lane: not on Spring Hill's schedule"
   },
   "add": [
    {
